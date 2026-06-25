@@ -1,0 +1,28 @@
+{
+  "name": "wdio-pactumjs-sample",
+  "version": "1.0.0",
+  "description": "Sample test automation project: WebdriverIO for UI validations and PactumJS for API validations",
+  "scripts": {
+    "test": "npm run test:api && npm run test:ui",
+    "test:ui": "wdio run ./wdio.conf.js",
+    "test:api": "mocha \"test/api/**/*.spec.js\" --timeout 30000"
+  },
+  "keywords": [
+    "webdriverio",
+    "pactumjs",
+    "ui-testing",
+    "api-testing",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@wdio/cli": "^8.40.0",
+    "@wdio/local-runner": "^8.40.0",
+    "@wdio/mocha-framework": "^8.40.0",
+    "@wdio/spec-reporter": "^8.40.0",
+    "chai": "^5.1.1",
+    "mocha": "^10.7.3",
+    "pactum": "^3.7.1"
+  }
+}
